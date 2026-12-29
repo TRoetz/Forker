@@ -1,0 +1,22 @@
+# One owner/repo per line. run.ps1 passes this to forker --file.
+shadijhade/glint
+westpoint-io/mimik
+Dazfasta/hypermouse
+0x4m4/hexstrike-ai
+doorlessai/explainer-video
+actionbook/rust-skills
+LewisOrton/tailremote
+danieldaeschle/rusty-teams
+glincker/awesome-selfhosted-ai
+bookorbit/bookorbit
+Jaksenc/icon-design
+juansebsol/re-pixel
+sudiptacmd/homedroid
+mixooo/Soranix
+dickwu/apple-design-skill
+Jeomon/Windows-Use
+erkamyaman/safe-anything
+ashishpatel26/500-AI-Agents-Projects
+Casellus/LiteChat
+ShareX/ShareX
+anomalyco/hex
